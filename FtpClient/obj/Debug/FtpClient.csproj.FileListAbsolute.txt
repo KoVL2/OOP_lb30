@@ -1,0 +1,11 @@
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.csproj.AssemblyReference.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.Properties.Resources.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.csproj.GenerateResource.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.csproj.CoreCompileInputs.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\bin\Debug\FtpClient.exe.config
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\bin\Debug\FtpClient.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\bin\Debug\FtpClient.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.Form1.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб30\FtpClient\FtpClient\obj\Debug\FtpClient.exe.config
